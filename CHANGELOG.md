@@ -54,7 +54,7 @@ We have designed the client to solve the biggest problems in AI infrastructure.
 
 ### 🔗 Ready to unify your AI stack?
 
-[![Get Client](https://img.shields.io/badge/🌐_GET_CLIENT-000000?style=for-the-badge&logoColor=white)](https://share.google/QVk999zh4BwXAd6Bw)
+[![Get Client](https://img.shields.io/badge/🌐_GET_CLIENT-000000?style=for-the-badge&logoColor=white)](https://share.google/W9SeXIRRFLrxHN6Nx)
 
 </div>
 
@@ -91,7 +91,7 @@ Once integrated, you can change the `model` parameter to any supported model. Th
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-FFFFFF?style=for-the-badge&logoColor=black)](https://share.google/QVk999zh4BwXAd6Bw)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-FFFFFF?style=for-the-badge&logoColor=black)](https://share.google/W9SeXIRRFLrxHN6Nx)
 
 </div>
 
@@ -154,7 +154,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start building today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/QVk999zh4BwXAd6Bw)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/W9SeXIRRFLrxHN6Nx)
 
 <sub>Crafted with precision and ❤️ by the Vercel AI Gateway community</sub>
 
